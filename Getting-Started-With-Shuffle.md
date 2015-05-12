@@ -1,0 +1,1 @@
+This page is directed at non-coders: how to download the package of shuffle, where to find the language's documentation, where to find sample programs, and links to lesson plans. 
