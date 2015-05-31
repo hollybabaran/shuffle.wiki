@@ -1,4 +1,4 @@
-1. You first need a generic distribution of MPS to package it 
+1. You first need a generic distribution of MPS to package it, download it [here](https://www.jetbrains.com/mps/download/)
 2. Go to the to the solution shuffle.build and open "shuffle" and "shuffleDistribution"
 3. In each file under "macros" change the macro mps_home to a relative path pointing to your generic distribution of MPS for both "shuffle" and "shuffleDistribution"
 4. build shuffle.build the right click and select run on "shuffle" then on "shuffleDistribution"
